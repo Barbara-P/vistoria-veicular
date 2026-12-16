@@ -1,0 +1,15 @@
+[
+  {"id":"T01","descricao":"Quatro vistas essenciais cobertas por fotos válidas","regioes":["frente","traseira","lateral_esquerda","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"aprovada"},
+  {"id":"T02","descricao":"Falta vista traseira","regioes":["frente","lateral_esquerda","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T03","descricao":"Falta lateral esquerda","regioes":["frente","traseira","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T04","descricao":"Vista diagonal cobre frente e lateral esquerda","regioes":["frente_lateral_esquerda","traseira","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"aprovada"},
+  {"id":"T05","descricao":"Foto de moto inválida mesmo com quatro vistas","regioes":["frente","traseira","lateral_esquerda","lateral_direita"],"todos_sao_carros":false,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T06","descricao":"Foto escura ou desfocada exige reenvio","regioes":["frente","traseira","lateral_esquerda","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":false,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T07","descricao":"Quatro fotos mostrando somente a frente não cobrem laterais/traseira","regioes":["frente","frente","frente","frente"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T08","descricao":"Ângulos diagonais cobrem todas as quatro vistas","regioes":["frente_lateral_esquerda","traseira_lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"aprovada"},
+  {"id":"T09","descricao":"Arquivo extra sem automóvel bloqueia a análise","regioes":["frente","traseira","lateral_esquerda","lateral_direita","indefinida"],"todos_sao_carros":false,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T10","descricao":"Foto de pneu adicional não substitui vista lateral","regioes":["frente","traseira","lateral_esquerda","pneu"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","esperado":"reenvio_necessario"},
+  {"id":"T11","descricao":"Quatro vistas pertencem a dois carros diferentes","regioes":["frente","traseira","lateral_esquerda","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"nao","esperado":"reenvio_necessario"},
+  {"id":"T12","descricao":"A identidade do carro não pode ser confirmada com segurança","regioes":["frente","traseira","lateral_esquerda","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"incerto","esperado":"reenvio_necessario"},
+  {"id":"T13","descricao":"Carro com avaria aparente, imagens visíveis e todas do mesmo veículo","regioes":["frente","traseira","lateral_esquerda","lateral_direita"],"todos_sao_carros":true,"todas_visiveis":true,"mesmo_veiculo":"sim","avaria_aparente":true,"esperado":"aprovada"}
+]
